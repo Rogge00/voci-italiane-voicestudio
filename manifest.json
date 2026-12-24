@@ -7,7 +7,7 @@
     {
       "id": "voci-italiane",
       "name": "Voci italiane",
-      "description": "Voci progettate per l'italiano, ognuna con la sua anteprima in italiano.",
+      "description": "Voci italiane create con l'IA, ognuna con la sua anteprima in italiano.",
       "icon": "Languages",
       "item_ids": [
         "it_matteo",
@@ -36,263 +36,483 @@
   "items": [
     {
       "id": "it_matteo",
-      "type": "preset",
       "name": "Matteo – Narratore caldo",
       "use_case": "narration",
-      "instruct": "male, middle-aged, low pitch",
       "language": "Italian",
-      "sample_script": "La valle era rimasta in silenzio per cent'anni. Poi, una notte, qualcosa si mosse sotto il vecchio ponte di pietra.",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "male",
+        "age": "middle-aged",
+        "pitch": "low pitch",
+        "accent": null,
+        "whisper": false,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_matteo_1003.wav",
+        "sha256": "80f7eca224c64c1f1f54afcb12f789274ada0bd76fb05718c47c0238d45e3c4c",
+        "ref_text": "La valle era rimasta in silenzio per cent'anni. Poi, una notte, qualcosa si mosse sotto il vecchio ponte di pietra."
+      }
     },
     {
       "id": "it_elena",
-      "type": "preset",
       "name": "Elena – Audiolibri",
       "use_case": "narration",
-      "instruct": "female, middle-aged, moderate pitch",
       "language": "Italian",
-      "sample_script": "Chiuse la lettera, spense la lampada e restò a guardare il mare. Domani, pensò, sarebbe cambiato tutto.",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "female",
+        "age": "middle-aged",
+        "pitch": "moderate pitch",
+        "accent": null,
+        "whisper": false,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_elena_1050.wav",
+        "sha256": "da8a2d33519437664e4f174b2da6ccdcd8277cfe62752a8a4ed841b199f9af89",
+        "ref_text": "Chiuse la lettera, spense la lampada e restò a guardare il mare. Domani, pensò, sarebbe cambiato tutto."
+      }
     },
     {
       "id": "it_ettore",
-      "type": "preset",
       "name": "Ettore – Documentari",
       "use_case": "narration",
-      "instruct": "male, elderly, very low pitch",
       "language": "Italian",
-      "sample_script": "A tremila metri di quota l'inverno dura otto mesi. Eppure, anche quassù, la vita trova sempre il modo di ricominciare.",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "male",
+        "age": "elderly",
+        "pitch": "low pitch",
+        "accent": null,
+        "whisper": false,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_ettore_1105.wav",
+        "sha256": "3365f50276a001438c06ef9240c70b50fcbde253aa11224d7586746fcd5e4ca0",
+        "ref_text": "A tremila metri di quota l'inverno dura otto mesi. Eppure, anche quassù, la vita trova sempre il modo di ricominciare."
+      }
     },
     {
       "id": "it_nonna_ada",
-      "type": "preset",
       "name": "Nonna Ada – Fiabe della buonanotte",
       "use_case": "narration",
-      "instruct": "female, elderly, moderate pitch",
       "language": "Italian",
-      "sample_script": "C'era una volta, in un paesino tra le montagne, una bambina che parlava con le stelle. Vieni, siediti qui, che te la racconto.",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "female",
+        "age": "elderly",
+        "pitch": "moderate pitch",
+        "accent": null,
+        "whisper": false,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_nonna_ada_1150.wav",
+        "sha256": "29a21972a98ffc58f21280eebc302d62f2bee55b58b005c22d5bf1967c0c1e42",
+        "ref_text": "C'era una volta, in un paesino tra le montagne, una bambina che parlava con le stelle. Vieni, siediti qui, che te la racconto."
+      }
     },
     {
       "id": "it_marco",
-      "type": "preset",
       "name": "Marco – Amico al bar",
       "use_case": "conversational",
-      "instruct": "male, young adult, moderate pitch",
       "language": "Italian",
-      "sample_script": "Guarda, te lo dico subito: ieri sera è stata una serata assurda. Siediti, prendi un caffè, che ti racconto tutto.",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "male",
+        "age": "young adult",
+        "pitch": "moderate pitch",
+        "accent": null,
+        "whisper": false,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_marco_1203.wav",
+        "sha256": "71f549a1bca8957a8ce5cac423c3d9870a2521b079b9109d83f92888ec4226f4",
+        "ref_text": "Guarda, te lo dico subito: ieri sera è stata una serata assurda. Siediti, prendi un caffè, che ti racconto tutto."
+      }
     },
     {
       "id": "it_giulia",
-      "type": "preset",
       "name": "Giulia – Voce naturale",
       "use_case": "conversational",
-      "instruct": "female, young adult, moderate pitch",
       "language": "Italian",
-      "sample_script": "Ciao! Scusa il ritardo, ho trovato traffico. Allora, come stai? È una vita che non ci sentiamo.",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "female",
+        "age": "young adult",
+        "pitch": "moderate pitch",
+        "accent": null,
+        "whisper": false,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_giulia_1252.wav",
+        "sha256": "8e980be828b0bae0a5199f72d3c0fbb679ec19b9089bb1cfe79c2e81774b6bcf",
+        "ref_text": "Ciao! Scusa il ritardo, ho trovato traffico. Allora, come stai? È una vita che non ci sentiamo."
+      }
     },
     {
       "id": "it_sara",
-      "type": "preset",
       "name": "Sara – Assistente clienti",
       "use_case": "conversational",
-      "instruct": "female, young adult, low pitch",
       "language": "Italian",
-      "sample_script": "Buongiorno, sono Sara. Ho trovato la sua prenotazione: vuole confermarla oppure preferisce cambiare orario?",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "female",
+        "age": "young adult",
+        "pitch": "low pitch",
+        "accent": null,
+        "whisper": false,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_sara_1301.wav",
+        "sha256": "5ab1bcc0403777235df5cd39ca0f5d616d610097e517ab45f406df8afbdf0cc0",
+        "ref_text": "Buongiorno, sono Sara. Ho trovato la sua prenotazione: vuole confermarla oppure preferisce cambiare orario?"
+      }
     },
     {
       "id": "it_paolo",
-      "type": "preset",
       "name": "Paolo – Centralino",
       "use_case": "conversational",
-      "instruct": "male, middle-aged, moderate pitch",
       "language": "Italian",
-      "sample_script": "Grazie per aver chiamato. Tutti gli operatori sono occupati: resti in linea, le risponderemo il prima possibile.",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "male",
+        "age": "middle-aged",
+        "pitch": "moderate pitch",
+        "accent": null,
+        "whisper": false,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_paolo_1352.wav",
+        "sha256": "bd21f78e1b78e85458afe86165176719230e27c3390e89a5b6adad0c68e190ee",
+        "ref_text": "Grazie per aver chiamato. Tutti gli operatori sono occupati: resti in linea, le risponderemo il prima possibile."
+      }
     },
     {
       "id": "it_davide",
-      "type": "preset",
       "name": "Davide – Reel e video brevi",
       "use_case": "social",
-      "instruct": "male, young adult, high pitch",
       "language": "Italian",
-      "sample_script": "Fermati un secondo! Tre errori che fanno tutti in cucina, e il terzo, fidati, lo fai anche tu.",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "male",
+        "age": "young adult",
+        "pitch": "high pitch",
+        "accent": null,
+        "whisper": false,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_davide_1405.wav",
+        "sha256": "29566b520b4e650da3a560da8ca5350f13308ba04e43c2f356a1e1d6f6360bd6",
+        "ref_text": "Fermati un secondo! Tre errori che fanno tutti in cucina, e il terzo, fidati, lo fai anche tu."
+      }
     },
     {
       "id": "it_chiara",
-      "type": "preset",
       "name": "Chiara – Storie e vlog",
       "use_case": "social",
-      "instruct": "female, young adult, high pitch",
       "language": "Italian",
-      "sample_script": "Ragazzi, buongiorno! Oggi vi porto con me a scoprire un posto bellissimo. Siete pronti? Andiamo!",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "female",
+        "age": "young adult",
+        "pitch": "high pitch",
+        "accent": null,
+        "whisper": false,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_chiara_1452.wav",
+        "sha256": "a806a428d436e00a23b5392df2ef3793298038f7e74379290d78b2df111cf29b",
+        "ref_text": "Ragazzi, buongiorno! Oggi vi porto con me a scoprire un posto bellissimo. Siete pronti? Andiamo!"
+      }
     },
     {
       "id": "it_andrea",
-      "type": "preset",
       "name": "Andrea – Spot energico",
       "use_case": "advertisement",
-      "instruct": "male, young adult, low pitch",
       "language": "Italian",
-      "sample_script": "Solo questo fine settimana, tutto a metà prezzo. Hai capito bene: metà prezzo. Ti aspettiamo in negozio!",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "male",
+        "age": "young adult",
+        "pitch": "low pitch",
+        "accent": null,
+        "whisper": false,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_andrea_1500.wav",
+        "sha256": "b7de3d451da1f6068f992badc0cff84dedf783cc359aff32adbe4bef0e8ffd95",
+        "ref_text": "Solo questo fine settimana, tutto a metà prezzo. Hai capito bene: metà prezzo. Ti aspettiamo in negozio!"
+      }
     },
     {
       "id": "it_valentina",
-      "type": "preset",
       "name": "Valentina – Spot elegante",
       "use_case": "advertisement",
-      "instruct": "female, middle-aged, low pitch",
       "language": "Italian",
-      "sample_script": "Ci sono dettagli che non si spiegano. Si sentono. La nuova collezione, da oggi in boutique.",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "female",
+        "age": "middle-aged",
+        "pitch": "low pitch",
+        "accent": null,
+        "whisper": false,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_valentina_1551.wav",
+        "sha256": "02573b6a30212a46c008e0d8a3a1ea53db040db23f48bed2999d2ccde3603f72",
+        "ref_text": "Ci sono dettagli che non si spiegano. Si sentono. La nuova collezione, da oggi in boutique."
+      }
     },
     {
       "id": "it_bruno",
-      "type": "preset",
       "name": "Bruno – Trailer cinema",
       "use_case": "entertainment",
-      "instruct": "male, middle-aged, very low pitch",
       "language": "Italian",
-      "sample_script": "In un mondo senza regole, un solo uomo ha il coraggio di tornare indietro. Quest'inverno, al cinema.",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "male",
+        "age": "middle-aged",
+        "pitch": "low pitch",
+        "accent": null,
+        "whisper": false,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_bruno_1604.wav",
+        "sha256": "c79cbb13af64420fcb76fbff0a5ed840d2c182fc9babaa28a243950401da7966",
+        "ref_text": "In un mondo senza regole, un solo uomo ha il coraggio di tornare indietro. Quest'inverno, al cinema."
+      }
     },
     {
       "id": "it_roberta",
-      "type": "preset",
       "name": "Roberta – Conduttrice radio",
       "use_case": "entertainment",
-      "instruct": "female, middle-aged, high pitch",
       "language": "Italian",
-      "sample_script": "Sono le otto in punto e siete in ottima compagnia! Restate con noi: tra poco musica, ospiti e tante sorprese.",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "female",
+        "age": "middle-aged",
+        "pitch": "high pitch",
+        "accent": null,
+        "whisper": false,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_roberta_1650.wav",
+        "sha256": "2a91aed118c8ae5024a35f2b2913dbb1324e6f2b364721cfb38b63e55e8eb9ff",
+        "ref_text": "Sono le otto in punto e siete in ottima compagnia! Restate con noi: tra poco musica, ospiti e tante sorprese."
+      }
     },
     {
       "id": "it_francesco",
-      "type": "preset",
       "name": "Francesco – Tutorial e corsi",
       "use_case": "informative",
-      "instruct": "male, elderly, moderate pitch",
       "language": "Italian",
-      "sample_script": "Benvenuti alla prima lezione. Oggi vediamo le basi, un passo alla volta: alla fine saprete fare tutto da soli.",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "male",
+        "age": "middle-aged",
+        "pitch": "moderate pitch",
+        "accent": null,
+        "whisper": false,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_francesco_1703.wav",
+        "sha256": "aa9be7be4ac283ed00cb72c5ab3c1fe91c21e6099c5d42d526818a91aaca0915",
+        "ref_text": "Benvenuti alla prima lezione. Oggi vediamo le basi, un passo alla volta: alla fine saprete fare tutto da soli."
+      }
     },
     {
       "id": "it_alessandro",
-      "type": "preset",
       "name": "Alessandro – Notiziario",
       "use_case": "informative",
-      "instruct": "male, elderly, low pitch",
       "language": "Italian",
-      "sample_script": "Buonasera. In apertura le notizie dall'Italia: maltempo al Nord, scuole chiuse in tre regioni e treni in ritardo.",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "male",
+        "age": "middle-aged",
+        "pitch": "moderate pitch",
+        "accent": null,
+        "whisper": false,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_alessandro_1753.wav",
+        "sha256": "561ab1aa6537106855fefbe07ab37aa39777d9844645ea35614b9eeeca52bc55",
+        "ref_text": "Buonasera. In apertura le notizie dall'Italia: maltempo al Nord, scuole chiuse in tre regioni e treni in ritardo."
+      }
     },
     {
       "id": "it_marta",
-      "type": "preset",
       "name": "Marta – Voce aziendale",
       "use_case": "informative",
-      "instruct": "female, elderly, low pitch",
       "language": "Italian",
-      "sample_script": "Nel corso dell'ultimo anno abbiamo ascoltato i nostri clienti. Ecco che cosa abbiamo imparato, e che cosa cambierà.",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "female",
+        "age": "middle-aged",
+        "pitch": "moderate pitch",
+        "accent": null,
+        "whisper": false,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_marta_1800.wav",
+        "sha256": "b12d73419d80cc9f5f7b9eded51ae85067a424f020c9ae60ca63634eda5f18c5",
+        "ref_text": "Nel corso dell'ultimo anno abbiamo ascoltato i nostri clienti. Ecco che cosa abbiamo imparato, e che cosa cambierà."
+      }
     },
     {
       "id": "it_tommy",
-      "type": "preset",
       "name": "Tommy – Bambino",
       "use_case": "characters",
-      "instruct": "male, child, high pitch",
       "language": "Italian",
-      "sample_script": "Mamma, mamma, guarda! Ho costruito un'astronave con le scatole! Adesso parto per la Luna, torno per cena.",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "male",
+        "age": "child",
+        "pitch": "high pitch",
+        "accent": null,
+        "whisper": false,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_tommy_1852.wav",
+        "sha256": "1486bb08c351296ac6f20c6b9a8b2102786ffc5404fe244ff6933c81595b1a26",
+        "ref_text": "Mamma, mamma, guarda! Ho costruito un'astronave con le scatole! Adesso parto per la Luna, torno per cena."
+      }
     },
     {
       "id": "it_morgana",
-      "type": "preset",
       "name": "Morgana – Strega",
       "use_case": "characters",
-      "instruct": "female, elderly, high pitch",
       "language": "Italian",
-      "sample_script": "Avvicinati, piccolo mio, non avere paura. Un solo morso di questa mela e tutti i tuoi desideri si avvereranno.",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "female",
+        "age": "elderly",
+        "pitch": "high pitch",
+        "accent": null,
+        "whisper": false,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_morgana_1900.wav",
+        "sha256": "09b90ff666b140dd979b5e1ab6f90218b3002af6ae8025517b49f2744eea4180",
+        "ref_text": "Avvicinati, piccolo mio, non avere paura. Un solo morso di questa mela e tutti i tuoi desideri si avvereranno."
+      }
     },
     {
       "id": "it_iris",
-      "type": "preset",
       "name": "Iris – Sussurro rilassante",
       "use_case": "narration",
-      "instruct": "female, young adult, whisper",
       "language": "Italian",
-      "sample_script": "Chiudi gli occhi. Respira piano. Lascia andare la giornata, un pensiero alla volta. Va tutto bene.",
       "author": "Rogge00",
       "license": "OpenRAIL-M",
       "source": "voci-italiane",
-      "added_at": "2026-12-24"
+      "added_at": "2026-12-24",
+      "type": "voice",
+      "facets": {
+        "gender": "female",
+        "age": "young adult",
+        "pitch": null,
+        "accent": null,
+        "whisper": true,
+        "lang": "Italian"
+      },
+      "audio": {
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_iris_1950.wav",
+        "sha256": "d72314023bf6160e7e52db81263a439867076e58a9106d90999d4b09541ed053",
+        "ref_text": "Chiudi gli occhi. Respira piano. Lascia andare la giornata, un pensiero alla volta. Va tutto bene."
+      }
     }
   ]
 }

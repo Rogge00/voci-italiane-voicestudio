@@ -1,7 +1,7 @@
 # Voci italiane per VoiceStudio
 
 20 voci progettate per [VoiceStudio](https://github.com/debpalash/VoiceStudio), ognuna con anteprima in italiano.
-Il pacchetto contiene solo descrizioni e frasi di prova: nessuna registrazione di persone reali. L'audio viene creato sul tuo PC.
+Le voci sono create con l'IA (OmniVoice): nessuna registrazione di persone reali. Gli audio sono inclusi, quindi l'anteprima parte subito.
 
 | Voce | Uso |
 |---|---|
@@ -35,4 +35,4 @@ Crea il file `gallery_sources.json` nella cartella dati di VoiceStudio (su Windo
 ```
 
 Poi apri la galleria, scheda Community, e scegli il pacchetto "Voci italiane".
-Il primo ascolto di ogni voce è lento, poi l'anteprima resta salvata.
+Se usi una voce, VoiceStudio la clona dall'audio di anteprima, così il timbro resta quello che hai sentito.
