@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "name": "Voci italiane",
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "homepage": "https://github.com/Rogge00/voci-italiane-voicestudio",
   "packs": [
     {
@@ -119,14 +119,14 @@
       "facets": {
         "gender": "female",
         "age": "elderly",
-        "pitch": "moderate pitch",
+        "pitch": "high pitch",
         "accent": null,
         "whisper": false,
         "lang": "Italian"
       },
       "audio": {
-        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_nonna_ada_1150.wav",
-        "sha256": "29a21972a98ffc58f21280eebc302d62f2bee55b58b005c22d5bf1967c0c1e42",
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_nonna_ada_3001.wav",
+        "sha256": "9e2f450d49cc3f4cc97a3989618e5208e0121f1fd9f673b49db998c539cc4d6b",
         "ref_text": "C'era una volta, in un paesino tra le montagne, una bambina che parlava con le stelle. Vieni, siediti qui, che te la racconto."
       }
     },
@@ -245,8 +245,8 @@
         "lang": "Italian"
       },
       "audio": {
-        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_davide_1405.wav",
-        "sha256": "29566b520b4e650da3a560da8ca5350f13308ba04e43c2f356a1e1d6f6360bd6",
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_davide_3005.wav",
+        "sha256": "b40d8c505c82f5b0742ec2bf28975e8eb7c10d712114464a632fe8ff138e7838",
         "ref_text": "Fermati un secondo! Tre errori che fanno tutti in cucina, e il terzo, fidati, lo fai anche tu."
       }
     },
@@ -479,14 +479,14 @@
       "facets": {
         "gender": "female",
         "age": "elderly",
-        "pitch": "high pitch",
+        "pitch": "very low pitch",
         "accent": null,
         "whisper": false,
         "lang": "Italian"
       },
       "audio": {
-        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_morgana_1900.wav",
-        "sha256": "09b90ff666b140dd979b5e1ab6f90218b3002af6ae8025517b49f2744eea4180",
+        "url": "https://raw.githubusercontent.com/Rogge00/voci-italiane-voicestudio/main/audio/it_morgana_3002.wav",
+        "sha256": "8b72c5207b6d536cc42b63511289bf24feb8ea107ab18d8450f5af6f16461bf6",
         "ref_text": "Avvicinati, piccolo mio, non avere paura. Un solo morso di questa mela e tutti i tuoi desideri si avvereranno."
       }
     },
@@ -515,4 +515,4 @@
       }
     }
   ]
-}
+}
